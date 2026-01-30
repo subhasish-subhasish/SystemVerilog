@@ -1,0 +1,79 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/subha/sv/all_basic_sv
+vb2g
+Z1 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z2 !s110 1769777388
+!i10b 1
+!s100 z<W=`YO=Q0f_HS9M`576H0
+IgFc?RKPMFN7WbD;i=47Lf1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 !s105 binary_gray_sv_unit
+S1
+R0
+w1769776305
+Z5 8binary_gray.sv
+Z6 Fbinary_gray.sv
+L0 7
+Z7 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z8 !s108 1769777388.000000
+Z9 !s107 tb_binary_gray.sv|binary_gray.sv|
+Z10 !s90 -reportprogress|300|binary_gray.sv|tb_binary_gray.sv|
+!i113 1
+Z11 tCvgOpt 0
+vg2b
+R1
+!s110 1769776133
+!i10b 1
+!s100 <8[5HmXn=0GM5i]c84ad63
+I1A2Oam<D:@cS8o]zWcgco2
+R3
+R4
+S1
+R0
+w1769775727
+R5
+R6
+L0 21
+R7
+r1
+!s85 0
+31
+!s108 1769776133.000000
+R9
+R10
+!i113 1
+R11
+vtb
+R1
+R2
+!i10b 1
+!s100 _feg3lBVZWg9R2Zl=;CDa2
+IiOBAzRl`jf<KEKGfk@0Cd3
+R3
+!s105 tb_binary_gray_sv_unit
+S1
+R0
+w1769777385
+8tb_binary_gray.sv
+Ftb_binary_gray.sv
+L0 3
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
